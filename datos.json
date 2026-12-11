@@ -1,0 +1,23 @@
+[
+	{
+	"codigo":"P23",
+	"nombre":"Paracetamol Forte",
+	"laboratorio":"BAYER",
+	"precio":"1.25",
+	"cantidad":"58"
+	},
+	{
+	"codigo":"E98",
+	"nombre":"Acetaminofen fortex",
+	"laboratorio":"Fry",
+	"precio":"2.50",
+	"cantidad":"15"
+	},
+	{
+	"codigo":"S86",
+	"nombre":"Aspirina noche",
+	"laboratorio":"ki",
+	"precio":"3.85",
+	"cantidad":"45"
+	}
+]
